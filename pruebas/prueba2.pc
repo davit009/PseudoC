@@ -1,0 +1,18 @@
+program prueba_ciclos
+{
+    int i, suma, n;
+    suma = 0;
+    n = 5;
+    // Ciclo for: suma de 1 a n
+    for (i = 1; i <= n; i = i + 1)
+    {
+        suma = suma + i;
+    }
+    printf("Suma 1 a 5:");
+    i = 0;
+    while (i < n && suma > 0)
+    {
+        i = i + 1;
+    }
+    printf("While terminado");
+}

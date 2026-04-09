@@ -1,0 +1,16 @@
+program prueba_constantes
+{
+    int hex_val;
+    float pi, e_val;
+    /* comentario externo
+       /* comentario anidado */
+       fin del externo */
+    hex_val = 0xFF;
+    pi      = 3.14159;
+    e_val   = 2.718E+0;
+    if (hex_val == 255)
+    {
+        printf("hex es 255");
+    }
+    printf("pi vale: 3.14159");
+}

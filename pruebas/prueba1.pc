@@ -1,0 +1,17 @@
+program prueba_aritmetica
+{
+    int a, b, c;
+    float resultado;
+    a = 10;
+    b = 3;
+    c = a * b + 2;          /* multiplicacion y suma */
+    resultado = 5.5 + a;
+    if (c >= 30)
+    {
+        printf("c es mayor o igual a 30");
+    }
+    else
+    {
+        printf("c es menor que 30");
+    }
+}

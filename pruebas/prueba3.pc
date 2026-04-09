@@ -1,0 +1,19 @@
+program mi_primer_ejemplo
+{
+    int i, j, k;
+    char c;
+    float x[10];
+    k = 1;
+    do {
+        for (i = 1; i <= 10; i = i + 1) /* comentario 1 */
+        {
+            printf("programa de ejemplo..");
+            if (i == k)  /* comentario 2 */
+            {
+                j = j + 1;
+                i = 3 * k + 2 / j;
+            }
+        }
+        k = k + 1;
+    } while (k < 8);
+}
